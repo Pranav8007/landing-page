@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Saurmandal - Explore the Solar System</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; background: #0b0e23; color: #fff; line-height: 1.6; }
+
+    /* Header */
+    header {
+      text-align: center;
+      padding: 40px 20px;
+      background: linear-gradient(to right, #111, #1a1a3d);
+    }
+    header h1 { font-size: 2.8rem; margin-bottom: 10px; }
+    header p { font-size: 1.2rem; color: #bbb; }
+
+    /* Hero Section */
+    .hero {
+      text-align: center;
+      padding: 50px 20px;
+      background: #10132b;
+    }
+    .hero h2 { font-size: 2rem; margin-bottom: 15px; }
+    .hero p { font-size: 1.1rem; max-width: 700px; margin: auto; color: #ccc; }
+
+    /* Planets Section */
+    .planets {
+      padding: 60px 20px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 25px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    .planet-card {
+      background: #1a1d3b;
+      padding: 20px;
+      text-align: center;
+      border-radius: 12px;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .planet-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+    }
+    .planet-card img {
+      width: 100px;
+      height: 100px;
+      margin-bottom: 15px;
+    }
+    .planet-card a {
+      color: #4ad3ff;
+      text-decoration: none;
+      font-size: 1.2rem;
+      font-weight: bold;
+    }
+    .planet-card p {
+      font-size: 0.95rem;
+      color: #ddd;
+      margin-top: 8px;
+    }
+
+    /* Footer */
+    footer {
+      background: #080a16;
+      text-align: center;
+      padding: 20px 10px;
+      color: #aaa;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>Saurmandal</h1>
+    <p>Explore Every Fact About the Solar System</p>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h2>Discover the Wonders of Our Solar System</h2>
+    <p>
+      Welcome to <strong>Saurmandal</strong> — your ultimate guide to planets, moons,
+      and everything that exists in our solar system. Click on any world to learn fascinating
+      facts, history, and science behind it!
+    </p>
+  </section>
+
+  <!-- Planets -->
+  <section class="planets">
+    <div class="planet-card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/3/3d/Mercury_in_true_color.jpg" alt="Mercury">
+      <a href="mercury.html">Mercury</a>
+      <p>The smallest and closest planet to the Sun.
+        Mercury is the closest planet to the Sun.
+
+It is the smallest planet in our solar system.
+
+A day on Mercury lasts 59 Earth days.
+
+A year on Mercury is only 88 Earth days long.
+
+Mercury has no moons or rings.
+
+Temperatures range from -173°C at night to 427°C in the day.
+
+Mercury’s surface is covered with craters like the Moon.
+
+It has a very thin atmosphere, called an exosphere.
+
+Mercury is named after the Roman messenger god.
+
+The planet is visible to the naked eye from Earth.
+      </p>
+    </div>
+
+    <div class="planet-card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/8/85/Venus_globe.jpg" alt="Venus">
+      <a href="venus.html">Venus</a>
+      <p>Earth’s twin with scorching temperatures.
+        Venus is the second planet from the Sun.
+
+It is often called Earth’s twin due to similar size.
+
+Venus is the hottest planet in the solar system.
+
+Its atmosphere is mostly carbon dioxide with sulfuric acid clouds.
+
+A day on Venus is longer than its year.
+
+Venus rotates backward (retrograde rotation) compared to most planets.
+
+It shines as the brightest planet in the night sky.
+
+The surface pressure on Venus is 92 times that of Earth.
+
+Venus has no moons or rings.
+
+Ancient civilizations called it the morning star and evening star.
+      </p>
+    </div>
+
+    <div class="planet-card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/9/97/The_Earth_seen_from_Apollo_17.jpg" alt="Earth">
+      <a href="earth.html">Earth</a>
+      <p>Our home — the only known planet with life.
+        Earth is the third planet from the Sun.
+
+It is the only known planet with life.
+
+About 71% of Earth’s surface is covered with water.
+
+Earth has one natural satellite – the Moon.
+
+It takes 365 days to orbit the Sun.
+
+Earth’s atmosphere is rich in nitrogen and oxygen.
+
+It has a magnetic field that protects life from solar radiation.
+
+Earth is about 4.5 billion years old.
+
+It is the fifth largest planet in the solar system.
+
+Earth’s rotation causes day and night.
+      </p>
+    </div>
+
+    <div class="planet-card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/0/02/OSIRIS_Mars_true_color.jpg" alt="Mars">
+      <a href="mars.html">Mars</a>
+      <p>The red planet with the tallest volcano.
+        Mars is the fourth planet from the Sun.
+
+It is called the Red Planet due to iron oxide on its surface.
+
+Mars has the largest volcano in the solar system – Olympus Mons.
+
+It has two small moons – Phobos and Deimos.
+
+A year on Mars equals 687 Earth days.
+
+Mars has the deepest canyon – Valles Marineris.
+
+Evidence suggests liquid water once flowed on its surface.
+
+Mars has seasons similar to Earth due to its tilt.
+
+Its atmosphere is thin and mostly carbon dioxide.
+
+Mars is a prime target for future human exploration.
+      </p>
+    </div>
+
+    <div class="planet-card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/e/e2/Jupiter.jpg" alt="Jupiter">
+      <a href="jupiter.html">Jupiter</a>
+      <p>The giant planet with a Great Red Spot.
+        Jupiter is the largest planet in the solar system.
+
+It is the fifth planet from the Sun.
+
+Jupiter is a gas giant made mostly of hydrogen and helium.
+
+It has a Great Red Spot, a giant storm for centuries.
+
+Jupiter has at least 95 known moons.
+
+Its largest moon, Ganymede, is bigger than Mercury.
+
+Jupiter has faint ring systems.
+
+It has the strongest magnetic field of all planets.
+
+A day on Jupiter lasts only 10 Earth hours.
+
+Jupiter played a role in protecting Earth by deflecting asteroids.
+      </p>
+    </div>
+
+    <div class="planet-card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/c/c7/Saturn_during_Equinox.jpg" alt="Saturn">
+      <a href="saturn.html">Saturn</a>
+      <p>Famous for its magnificent rings.
+        Saturn is the sixth planet from the Sun.
+
+It is famous for its beautiful ring system.
+
+Saturn is the second-largest planet in the solar system.
+
+It is a gas giant made of hydrogen and helium.
+
+A day on Saturn lasts about 10.7 Earth hours.
+
+Saturn has at least 146 known moons.
+
+Its largest moon, Titan, has lakes and rivers of methane.
+
+Saturn’s rings are mostly made of ice and rock particles.
+
+The planet is less dense than water, meaning it could float.
+
+Saturn’s winds can reach 1,800 km/h.
+      </p>
+    </div>
+
+    <div class="planet-card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/3/3d/Uranus2.jpg" alt="Uranus">
+      <a href="uranus.html">Uranus</a>
+      <p>The icy planet with a tilted axis.
+        Uranus is the seventh planet from the Sun.
+
+It is an ice giant with a cold atmosphere of hydrogen, helium, and methane.
+
+Uranus appears blue-green due to methane in its atmosphere.
+
+It rotates on its side, unlike most planets.
+
+A day on Uranus lasts about 17 hours.
+
+Its year is 84 Earth years long.
+
+Uranus has at least 27 known moons.
+
+It has faint rings surrounding the planet.
+
+Uranus’ extreme tilt causes unique seasonal changes.
+
+It was discovered by William Herschel in 1781.
+      </p>
+    </div>
+
+    <div class="planet-card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/5/56/Neptune_Full.jpg" alt="Neptune">
+      <a href="neptune.html">Neptune</a>
+      <p>The windy, deep-blue giant.
+        Neptune is the eighth planet from the Sun.
+
+It is an ice giant composed mainly of hydrogen, helium, and methane.
+
+Neptune appears deep blue due to methane in its atmosphere.
+
+A day on Neptune lasts about 16 hours.
+
+Its year is 165 Earth years long.
+
+Neptune has at least 14 known moons, including Triton.
+
+It has faint rings made of dust and ice particles.
+
+Neptune experiences the strongest winds in the solar system, up to 2,100 km/h.
+
+The Great Dark Spot is a storm similar to Jupiter’s Great Red Spot.
+
+Neptune was discovered in 1846 by Johann Galle.
+      </p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Saurmandal. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
